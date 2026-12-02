@@ -111,6 +111,16 @@ No extra scripts or styles are loaded on the storefront, and shared-tab rules ar
 
 Deactivating keeps everything. Deleting the plugin also keeps your tabs by default, so reinstalling brings them back. Tab data is only removed if you first tick "Delete all BulkTab data when the plugin is deleted" under Products → Tab settings.
 
+== Screenshots ==
+
+1. The storefront: a shared size guide tab next to the product's other tabs. BulkTab adds no scripts or styles.
+2. One shared tab, written once, shown on every product in Shoes and its sub-categories.
+3. One rule does the work: show this tab on every product in Shoes, sub-categories included.
+4. All shared tabs in one list under Products → Shared tabs.
+5. Per product: see which shared tabs apply, attach or hide one, and add the product's own tabs.
+6. Reorder or hide any tab on a single product, including the WooCommerce defaults.
+7. Store-wide tab layout: rename the Description tab, hide Reviews, and set the order of shared tabs.
+
 == Changelog ==
 
 = 0.1.0 =
