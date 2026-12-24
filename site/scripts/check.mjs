@@ -49,7 +49,7 @@ if (!existsSync(DIST)) {
 }
 
 // ------------------------------------------------------------------ inventory
-const POSTS = ['add-custom-product-tab-woocommerce', 'rename-reorder-remove-woocommerce-tabs', 'woocommerce-size-chart-tab', 'woocommerce-product-tabs-disappeared', 'bulk-edit-woocommerce-product-tabs-csv', 'import-woocommerce-product-tabs-wp-all-import', 'add-pdf-woocommerce-product-page', 'add-faq-woocommerce-product-page', 'add-video-woocommerce-product-page', 'add-ingredients-woocommerce-product-page', 'add-shipping-information-woocommerce-product-page', 'add-specifications-woocommerce-product-page', 'add-contact-form-woocommerce-product-page', 'translate-woocommerce-product-tabs'];
+const POSTS = ['add-custom-product-tab-woocommerce', 'rename-reorder-remove-woocommerce-tabs', 'woocommerce-size-chart-tab', 'woocommerce-product-tabs-disappeared', 'bulk-edit-woocommerce-product-tabs-csv', 'import-woocommerce-product-tabs-wp-all-import', 'add-pdf-woocommerce-product-page', 'add-faq-woocommerce-product-page', 'add-video-woocommerce-product-page', 'add-ingredients-woocommerce-product-page', 'add-shipping-information-woocommerce-product-page', 'add-specifications-woocommerce-product-page', 'add-contact-form-woocommerce-product-page', 'translate-woocommerce-product-tabs', 'woocommerce-product-tabs-shortcode'];
 const PAGES = ['/', '/features/', '/pricing/', '/blog/', ...POSTS.map((s) => `/blog/${s}/`), '/support/', '/install-pro/', '/privacy/', '/terms/'];
 const fileFor = (path) => (path === '/404.html' ? join(DIST, '404.html') : join(DIST, path, 'index.html'));
 const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
